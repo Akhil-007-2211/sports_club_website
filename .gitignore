@@ -1,0 +1,18 @@
+# Eclipse
+.metadata/
+.settings/
+.project
+.classpath
+
+# Maven
+target/
+
+# Logs
+*.log
+
+# Node
+node_modules/
+
+# IDE
+.idea/
+.vscode/
